@@ -17,6 +17,11 @@ Eunseob Choi<sup>1</sup> · Kyeonghun Kim<sup>2</sup> · Hyuk-Jae Lee<sup>3</sup
 
 **Different models can fail on the same cases.** CoFailMed measures shared failures in medical-segmentation pools using aligned per-case Dice scores. The primary study evaluates **11 pretrained encoders × 4 readout seeds × 5 tasks**, with frozen features and separately trained 1×1 convolutional readouts.
 
+**Project page:** <https://imsilab.github.io/CoFailMed/>
+
+This is the IMSI Lab copy of the NeurIPS 2026 release.  The original repository is
+<https://github.com/eunseobchoi/CoFailMed>.
+
 [![Figure 1: (a) frozen encoders A–K with trained heads 1–4, (b) case-aligned evaluation and failure events, (c) the pool-level shared-failure audit with mean effective sizes per task](assets/overview.png)](assets/overview.pdf)
 
 **Figure 1 — Shared failures reduce effective pool size.** (a) Letters A–K index the 11 frozen encoders and numbers 1–4 their separately trained heads. (b) Every member is evaluated on the same cases, and Dice scores below the threshold become failure events. (c) Dependence is measured in four-member pools drawn from distinct encoders; the bars show mean effective sizes over supported pools at each task's pooled P33 threshold.
